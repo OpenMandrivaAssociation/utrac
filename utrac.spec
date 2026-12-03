@@ -1,7 +1,7 @@
 Summary:	Universal Text Recognizer and Converter
 Name:		utrac
 Version:	0.3.0
-Release:	7
+Release:	8
 License:	GPL
 Group:		File tools
 URL:		https://utrac.sourceforge.net/
