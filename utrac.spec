@@ -18,7 +18,7 @@ ISO-8859-1, CP437...) and its end-of-line type (CR, LF, CRLF).
 %prep
 
 %setup -q
-%patch0 -p1
+%patch 0 -p1
 
 perl -pi -e "s|/usr/local|%{_prefix}|g" Makefile
 perl -pi -e "s|/lib|/%{_lib}|g" Makefile
